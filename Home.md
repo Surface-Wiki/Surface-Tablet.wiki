@@ -23,11 +23,10 @@ Surface Wiki describes Surface and Surface Pro models that have:
   * You understand performance will suffer compared to any of the Pro versions
 
 ### If I want the smallest size, when should I get a new Surface 3 instead of a used Surface Pro 1 or 2?
-  * You care about a square screen more than Pro features like more disk space and encryption
+  * You care about a square screen and best battery life more than a laptop processor, more disk space, widescreen, and encryption
   * You want a new product, not a used or refurbished Surface Pro 1 and 2
   * You understand performance will suffer compared to any of the Pro versions
 
-  * You're looking to spend under $600 USD and do not want a used Surface Pro 1 or 2 because a rectangular screen, better battery life, and 1/2 pound less weight means more to you than laptop-level performance, more disk space, and other Pro features in Surface Pro 1 and 2
 
 ## Surface Models
 
