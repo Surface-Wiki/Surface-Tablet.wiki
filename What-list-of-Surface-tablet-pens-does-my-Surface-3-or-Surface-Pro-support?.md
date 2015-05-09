@@ -24,5 +24,5 @@ The full list of supported pens:
 
 **Related Questions**
 
-Is there a different between pen technologies (Surface 3 or Wacom)?
+What is the difference between pen input technologies between the Surface (Pro) 3 and Wacom?
 
