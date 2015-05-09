@@ -9,7 +9,7 @@ Surface Wiki describes Surface and Surface Pro models that have:
 * Pen input ([What list of tablet pens does my Surface support?](What-list-of-Surface-tablet-pens-does-my-Surface-3-or-Surface-Pro-support%3F))
 * Detachable keyboards (What list of keyboards can I use with my Surface/Surface Pro?)
 
-### What is the benefit of Surface Pro 1, 2, 3 than Non-Pro?
+### What is the benefit of Surface Pro 1, 2, 3 over Non-Pro?
   * Pro: Intel laptop processor, Windows 8.1 Pro, secure disk encryption
   * Non-Pro: Intel tablet processor and Windows 8
 
