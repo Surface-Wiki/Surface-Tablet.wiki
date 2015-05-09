@@ -1,11 +1,27 @@
 # Welcome to Surface Wiki!
 
-Welcome to [Surface Wiki, the Unofficial Guide to Microsoft Surface 3](http://SurfaceWiki.com) and earlier models for developers, artists, and students. 
+Welcome to [Surface Wiki, the Unofficial Guide to Microsoft Surface 3](http://SurfaceWiki.com) and earlier models for developers, artists, and students.
+
+Surface Wiki describes Surface and Surface Pro models that have:
+* Full Windows 8.1 (And will get a free upgrade to Windows 10)
+* Pen input (What list of tablet pens does my Surface support?)
+* Detchable keyboards (What list of keyboards can I use with my Surface/Surface Pro?)
+
+* Surface Wiki only describes models that use pen input and run real Windows.
 
 * Frequently Asked Questions
 
 ## Current Models
 
 * Microsoft Surface Pro 1:
+  Size: Widescreen 10'6"
+  Windows: Yes
+  Weight: 
 
-* Microsoft Surface Pro 2:
+* Microsoft Surface 3:
+  Full Windows: 
+  Weight: 
+
+* Microsoft Surface Pro 1:
+  Full Windows: 
+  Weight: 
