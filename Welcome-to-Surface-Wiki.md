@@ -2,7 +2,7 @@
 
 Welcome to [Surface Wiki, the Unofficial Guide to Microsoft Surface 3](http://SurfaceWiki.com) and earlier models for developers, artists, and students.
 
-# Four Surface Models are Recommended
+# Which Surface Is Right For Me?
 
 Surface Wiki describes Surface and Surface Pro models that have:
 * Full Windows 8.1 ([And every owner gets a free upgrade to Windows 10](Microsoft-Surface-and-Pro-On-Windows-10))
