@@ -13,10 +13,10 @@ Surface Wiki describes Surface and Surface Pro models that have:
 
 **All Surface models below support pen input and traditional Windows software**.
 
-* Microsoft Surface 3 (latest):
+* Microsoft Surface 3:
   * Rectangular, 10.6", 1.75lb
 
-* Microsoft Surface Pro 3 (latest):
+* Microsoft Surface Pro 3:
   * Rectangular, 13", 1.75lb
 
 * Microsoft Surface Pro 1 and Surface Pro 2:
