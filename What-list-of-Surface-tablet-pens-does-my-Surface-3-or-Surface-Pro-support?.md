@@ -17,7 +17,9 @@ The full list of supported pens:
 
 * Wacom Bamboo Stylus Feel (Black, White, or Carbon)
   * Heavier, wider and balanced like a real pen.
-  * Carbon is even heavier and feels more like a pen, but twice as expensive.
+    * The Carbon version is even heavier and feels more like a pen, but twice as expensive.
+  * There is no top button.
+  * The pen comes with a cap and two types of lead, soft and hard, with three refills each. 
 
 Related Questions
 
