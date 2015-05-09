@@ -28,6 +28,8 @@ Surface Wiki describes Surface and Surface Pro models that have:
   * You want a new product so you can buy accidental drop and spill coverage from Microsoft for 2 years and $99
   * You understand performance will suffer compared to any of the Pro versions
 
+### When should I buy Surface Pro 3?
+  * When you need a laptop-grade machine with pen input for a business or large sale right now and cannot wait a month or two for Surface Pro 4.
 
 ## Surface Models
 
