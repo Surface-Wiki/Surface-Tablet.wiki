@@ -24,9 +24,8 @@ Surface Wiki describes Surface and Surface Pro models that have:
   * You understand performance will suffer compared to any of the Pro versions
 
 ### If I want a Surface under 11", when should I get a new Surface 3 instead of a used Surface Pro 1 or 2?
-  * You care about a square screen and best battery life more than a laptop processor, more disk space, widescreen, and encryption
-  * You want a new product, not a used or refurbished Surface Pro 1 and 2
-  * You plan on buying accidental drop and spill coverage from Microsoft for 2 years and $99
+  * You care about a square screen, 30% lighter tablet, and double or triple battery life more than a laptop processor, more disk space, widescreen, and encryption
+  * You want a new product so you can buy accidental drop and spill coverage from Microsoft for 2 years and $99
   * You understand performance will suffer compared to any of the Pro versions
 
 
