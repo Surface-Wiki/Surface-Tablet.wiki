@@ -29,7 +29,7 @@ Surface Wiki describes Surface and Surface Pro models that have:
   * You understand performance will suffer compared to any of the Pro versions
 
 ### When should I buy Surface Pro 3?
-  * When you need a laptop-grade machine with pen input for a business or large sale right now and cannot wait a month or two for Surface Pro 4.
+  * You need a laptop-grade machine with pen input for a business employee right now and cannot wait a month or two for Surface Pro 4.
 
 ## Surface Models
 
