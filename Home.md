@@ -17,7 +17,7 @@ Surface Wiki describes Surface and Surface Pro models that have:
   * Surface 3 (Pro and Non-Pro) are lighter, double battery life, and a square screen (3:2)
   * The Surface Pro 1 and 2 are heavier, thicker, and widescreen (9:10)
 
-### Why should I buy Surface 3?
+### Why should I buy Surface 3 instead of Surface Pro 3?
   * You want the lightest and thinnest Surface that can replace a paper notebook
   * You want to open and share most files, games, and Windows applications
   * You understand performance will suffer compared to any of the Pro versions
