@@ -14,8 +14,8 @@ Surface Wiki describes Surface and Surface Pro models that have:
   * Non-Pro: Intel tablet processor and Windows 8
 
 ### What is the benefit of the third-generation (3)?
-  * Surface 3 (Pro and Non-Pro) are lighter, best battery life, and a square screen (3:2)
-  * The Surface Pro 1 and 2 are heavier, thicker, and have a widescreen (9:10)
+  * Surface 3 (Pro and Non-Pro) are lighter, double battery life, and a square screen (3:2)
+  * The Surface Pro 1 and 2 are heavier, thicker, and widescreen (9:10)
 
 ## Surface Models
 
