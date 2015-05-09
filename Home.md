@@ -9,7 +9,7 @@ Surface Wiki describes Surface and Surface Pro models that have:
 * Pen input ([What list of tablet pens does my Surface support?](What-list-of-Surface-tablet-pens-does-my-Surface-3-or-Surface-Pro-support%3F))
 * Detachable keyboards (What list of keyboards can I use with my Surface/Surface Pro?)
 
-## Current Models
+## Surface Models
 
 **All Surface models below support pen input and traditional Windows software**.
 
@@ -19,5 +19,5 @@ Surface Wiki describes Surface and Surface Pro models that have:
 * Microsoft Surface Pro 3:
   * Rectangular, 13", 1.75lb
 
-* Microsoft Surface Pro 1 and Surface Pro 2:
+* Microsoft Surface Pro 1 and Surface Pro 2 (previous versions):
   * Widescreen, 10'6", 2lb
