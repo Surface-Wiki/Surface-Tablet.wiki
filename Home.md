@@ -14,10 +14,10 @@ Surface Wiki describes Surface and Surface Pro models that have:
 **All Surface models below support pen input and traditional Windows software, and have a built-in kickstand**.
 
 * Microsoft Surface 3:
-  * Rectangular, 10.6", 1.75lb, three-angle kickstand
+  * Rectangular, 10.6", 1.75lb, triple-spot kickstand
 
 * Microsoft Surface Pro 3:
-  * Rectangular, 13", 1.75lb, any-angle kickstand
+  * Rectangular, 13", 1.75lb, any-spot kickstand
 
 * Microsoft Surface Pro 1 and Surface Pro 2:
-  * Widescreen, 10'6", 2lb, three-angle kickstand (one in Surface Pro 1)
+  * Widescreen, 10'6", 2lb, triple-spot kickstand (just one in Surface Pro 1)
