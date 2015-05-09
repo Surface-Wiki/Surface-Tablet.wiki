@@ -11,7 +11,7 @@ Surface Wiki describes Surface and Surface Pro models that have:
 
 ## Current Models
 
-All Surface models listed here use pen input and can run traditional Windows software** as well as Windows Store (tablet) apps.
+**All Surface models listed here use pen input and can run traditional Windows software** as well as Windows Store (tablet) apps.
 
 * Microsoft Surface Pro 1:
   Size: Widescreen 10'6"
