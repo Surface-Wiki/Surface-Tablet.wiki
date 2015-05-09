@@ -9,11 +9,9 @@ Surface Wiki describes Surface and Surface Pro models that have:
 * Pen input ([What list of tablet pens does my Surface support?](What-list-of-Surface-tablet-pens-does-my-Surface-3-or-Surface-Pro-support%3F))
 * Detachable keyboards (What list of keyboards can I use with my Surface/Surface Pro?)
 
-**Remember: Surface Wiki only describes Surface models that use pen input and can run traditional Windows software** as well as Windows Store (tablet) apps.
-
-* Frequently Asked Questions
-
 ## Current Models
+
+All Surface models listed here use pen input and can run traditional Windows software** as well as Windows Store (tablet) apps.
 
 * Microsoft Surface Pro 1:
   Size: Widescreen 10'6"
