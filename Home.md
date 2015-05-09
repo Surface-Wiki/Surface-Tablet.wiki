@@ -1,9 +1,11 @@
-# Welcome to Surface Wiki
+# Welcome to Surface Wiki!
 
 Welcome to [Surface Wiki, the Unofficial Guide to Microsoft Surface 3](http://SurfaceWiki.com) and earlier models for developers, artists, and students. 
 
-A summary of all Surface models:
+* Frequently Asked Questions
 
-Microsoft Surface Pro 1:
+## Current Models
 
-Microsoft Surface Pro 2:
+* Microsoft Surface Pro 1:
+
+* Microsoft Surface Pro 2:
