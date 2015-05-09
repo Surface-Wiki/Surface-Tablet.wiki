@@ -10,7 +10,7 @@ Surface Wiki describes Surface and Surface Pro models that have:
 * Detachable keyboards (What list of keyboards can I use with my Surface/Surface Pro?)
 
 ### What are the benefits of Pro?
-  * Pro: Much faster Intel laptop processor, Windows 8.1 Pro, more memory, more disk space, secure disk encryption
+  * Pro: Real Intel laptop processor, Windows 8.1 Pro, more memory, more disk space, secure disk encryption
   * Non-Pro: Intel tablet processor and Windows 8
 
 ### What is the benefit of buying the latest model?
