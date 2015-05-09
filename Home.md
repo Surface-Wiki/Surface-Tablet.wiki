@@ -22,7 +22,7 @@ Surface Wiki describes Surface and Surface Pro models that have:
   * You believe the reduced weight (1.37 vs 1.76) makes up for the reduced screen size (10.8" vs 13")
   * You understand performance will suffer compared to any of the Pro versions
 
-### When should I choose Surface 3 over Surface Pro 1 or 2?
+### When should I choose a new Surface 3 over an old Surface Pro 1 or 2?
   * You care about a square screen more than Pro features like more disk space and encryption
   * You want a new product, not a used or refurbished Surface Pro 1 and 2
   * You understand performance will suffer compared to any of the Pro versions
