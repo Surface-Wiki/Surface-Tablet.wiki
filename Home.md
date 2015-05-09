@@ -14,14 +14,14 @@ Surface Wiki describes Surface and Surface Pro models that have:
 **All Surface models below support pen input and traditional Windows software**.
 
 * Microsoft Surface Pro 1:
-  Size: Widescreen 10'6"
-  Windows: Yes
-  Weight: 
+  * Size: Widescreen 10'6"
+  * Windows: Yes
+  * Weight: 
 
 * Microsoft Surface 3:
-  Full Windows: 
-  Weight: 
+  * Full Windows: 
+  * Weight: 
 
 * Microsoft Surface Pro 1:
-  Full Windows: 
-  Weight: 
+  * Full Windows: 
+  * Weight: 
