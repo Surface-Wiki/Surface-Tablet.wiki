@@ -13,7 +13,7 @@ Surface Wiki describes Surface and Surface Pro models that have:
   * Pro: Intel laptop processor, Windows 8.1 Pro, secure disk encryption
   * Non-Pro: Intel tablet processor and Windows 8
 
-### What is the benefit of Surface 3 (third generation) vs 1 and 2?
+### What is the benefit of third generation of Surface versus 1 and 2?
   * Surface 3 (Pro and Non-Pro) are lighter, double battery life, and a square screen (3:2)
   * The Surface Pro 1 and 2 are heavier, thicker, and widescreen (9:10)
 
