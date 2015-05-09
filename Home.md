@@ -4,7 +4,7 @@ Welcome to [Surface Wiki, the Unofficial Guide to Microsoft Surface 3](http://Su
 
 ## Which Surface Is Right For Me?
 
-SurfaceWiki.com describes Surface and Surface Pro models that have:
+Surface Wiki describes Surface and Surface Pro models that have:
 * Full Windows 8.1 ([And every owner gets a free upgrade to Windows 10](Microsoft-Surface-and-Pro-On-Windows-10))
 * Pen input ([What list of tablet pens does my Surface support?](What-list-of-Surface-tablet-pens-does-my-Surface-3-or-Surface-Pro-support%3F))
 * Detchable keyboards (What list of keyboards can I use with my Surface/Surface Pro?)
