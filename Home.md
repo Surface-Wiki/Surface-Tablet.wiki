@@ -9,17 +9,17 @@ Surface Wiki describes Surface and Surface Pro models that have:
 * Pen input ([What list of tablet pens does my Surface support?](What-list-of-Surface-tablet-pens-does-my-Surface-3-or-Surface-Pro-support%3F))
 * Detachable keyboards (What list of keyboards can I use with my Surface/Surface Pro?)
 
-## Surface Models
-
-**All Surface models below support pen input and traditional Windows software, and have a built-in kickstand**.
-
-### What is the benefit of Pro?
+### What is the benefit of Surface Pro?
   * Pro: Intel laptop processor, Windows 8.1 Pro, secure disk encryption
   * Non-Pro: Intel tablet processor and Windows 8
 
 ### What is the benefit of Surface 3 and Pro 3?
   * Surface 3 (Pro and Non-Pro) are lighter, best battery life, and a square screen (3:2)
   * The Surface Pro 1 and 2 are heavier, thicker, and have a widescreen (9:10)
+
+## Surface Models
+
+**All Surface models below support pen input and traditional Windows software, and have a built-in kickstand**.
 
 * ### Microsoft Surface 3
   * Rectangular, 10.8", 1.37lb (622g), triple-spot kickstand, 10 hrs
