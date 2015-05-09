@@ -42,5 +42,5 @@ Surface Wiki describes Surface and Surface Pro models that have:
 * ###Microsoft Surface Pro 3
   * Rectangular, 12", 1.76lb, any-angle kickstand, 9 hrs
 
-* ###Microsoft Surface Pro 1 and Surface Pro 2
+* ###Microsoft Surface Pro 2 and Surface Pro 1
   * Widescreen, 10'6", 2.00 lb, triple-spot kickstand, 9 hrs (one-spot and 5hrs in Surface Pro 1)
