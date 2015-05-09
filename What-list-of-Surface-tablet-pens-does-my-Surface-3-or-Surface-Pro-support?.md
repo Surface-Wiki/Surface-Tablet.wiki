@@ -22,7 +22,7 @@ The full list of supported pens:
   * This pen includes a pen cap.
   * This pen includes two types of lead, soft and hard, with three refills each. 
 
-Related Questions
+**Related Questions**
 
 Is there a different between pen technologies (Surface 3 or Wacom)?
 
