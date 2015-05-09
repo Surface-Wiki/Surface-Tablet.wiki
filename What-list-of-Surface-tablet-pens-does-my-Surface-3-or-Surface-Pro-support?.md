@@ -3,8 +3,8 @@ The full list of supported pens:
 ## Surface 3 and Surface Pro 3:
 
 * Microsoft Surface Pen (Silver, Blue, Red, Black)
-  * The pen is a standard accessory with all Surface Pro 3 models.
-  * The pen is only included with Surface 3 models sold at Costco.
+  * Surface Pro 3: The pen is a standard accessory.
+  * Surface 3: The pen is only included with Surface 3 models sold at Costco.
   * The pens are interchangeable between Surface 3 and Surface Pro 3, but not older models.
   * The top button awakes the tablet and opens Microsoft OneNote for easy note-taking.
 
