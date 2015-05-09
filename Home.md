@@ -17,7 +17,7 @@ Surface Wiki describes Surface and Surface Pro models that have:
   * Rectangular, 10.6", 1.75lb, triple-spot kickstand
 
 * Microsoft Surface Pro 3:
-  * Rectangular, 13", 1.75lb, any-spot kickstand
+  * Rectangular, 13", 1.75lb, any-angle kickstand
 
 * Microsoft Surface Pro 1 and Surface Pro 2:
   * Widescreen, 10'6", 2lb, triple-spot kickstand (just one in Surface Pro 1)
