@@ -19,7 +19,8 @@ Surface Wiki describes Surface and Surface Pro models that have:
 
 ### When should I buy Surface 3 instead of Surface Pro 3?
   * You want the lightest and thinnest Surface that can replace a paper notebook
-  * You believe the cheaper price and the reduced weight (1.37 vs 1.76) makes up for the reduced screen size (10.8" vs 12")
+  * You believe the reduced weight (1.37 vs 1.76) makes up for the reduced screen size (10.8" vs 12")
+  * You believe the cheaper price makes up for the tablet-like performance, memory, and disk space
   * You understand performance will suffer compared to any of the Pro versions
 
 ### If I want a Surface under 11", when should I get a new Surface 3 instead of a used Surface Pro 1 or 2?
