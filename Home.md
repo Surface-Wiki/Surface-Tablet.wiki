@@ -10,7 +10,7 @@ Surface Wiki describes Surface and Surface Pro models that have:
 * Detachable keyboards (What list of keyboards can I use with my Surface/Surface Pro?)
 
 ### What are the benefits of Pro?
-  * Pro: Intel laptop processor, Windows 8.1 Pro, secure disk encryption
+  * Pro 1, 2, 3: Intel laptop processor, Windows 8.1 Pro, secure disk encryption
     * Pro models also include the pen, but Surface 3 owners can buy it separately
   * Non-Pro: Intel tablet processor and Windows 8
 
