@@ -17,6 +17,12 @@ Surface Wiki describes Surface and Surface Pro models that have:
   * Surface 3 (Pro and Non-Pro) are lighter, double battery life, and a square screen (3:2)
   * The Surface Pro 1 and 2 are heavier, thicker, and widescreen (9:10)
 
+### Why should I buy Surface 3?
+  * You want the lightest and thinnest Surface that can replace a paper notebook
+  * You want to open and share most files, games, and Windows applications
+  * You understand performance will suffer compared to any of the Pro versions
+  * You're looking to spend under $600 USD and do not want a used Surface Pro 1 or 2 because a rectangular screen, better battery life, and 1/2 pound less weight means more to you than laptop-level performance, more disk space, and other Pro features in Surface Pro 1 and 2
+
 ## Surface Models
 
 **All Surface models below support pen input and traditional Windows software, and have a built-in kickstand**.
